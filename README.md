@@ -1,18 +1,18 @@
-# 👋🧩 Morphe Patches template
+# 👋🧩 Sankaku Patches
 
-Template repository for Morphe Patches.
+Morphe patches for the Sankaku app (`com.sankakucomplex.channel.black`), written for version 4.29. More patches can be added over time.
 
 ## ❓ About
 
-Patches for apps I like.
+The first patch, **Enable video cache**, turns on the video player's built-in disk cache. The app never enables it, so videos download again on every play. Cached videos stay in the app's private cache folder.
 
 <!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/Cr0w4444/sankaku-cache-patches
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=Cr0w4444/sankaku-cache-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
@@ -147,4 +147,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Sankaku Patches are licensed under the [GNU General Public License v3.0](LICENSE)
