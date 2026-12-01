@@ -36,6 +36,13 @@ public final class VideoCachePatch {
             int dot = lastSegment.lastIndexOf('.');
             if (dot <= 0 || dot == lastSegment.length() - 1) return key;
 
+            // Drop the scheme and host too. The same file can be served from
+            // different hosts (for example a mirror or CDN node), and the path
+            // alone already identifies the file.
+            int hostStart = base.indexOf("://") + 3;
+            int pathStart = base.indexOf('/', hostStart);
+            if (pathStart > 0) return "video-cache:" + base.substring(pathStart);
+
             return base;
         } catch (Exception ex) {
             return key;
