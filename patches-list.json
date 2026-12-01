@@ -1,5 +1,55 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "Enable video cache",
+      "description": "Turns on the video player's disk cache, so a video you already watched plays from storage instead of downloading again. Cached videos stay in the app's private cache folder and are cleared with the app's cache.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.sankakucomplex.channel.black",
+          "name": "Sankaku",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF761C",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.29",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "cacheSizeMb",
+          "title": "Cache size (MB)",
+          "description": "How much storage the video cache can use. The oldest videos are removed first when it is full.",
+          "required": true,
+          "type": "int (Kotlin reflection is not available)",
+          "default": 1024,
+          "values": {
+            "512 MB": 512,
+            "1 GB": 1024,
+            "2 GB": 2048,
+            "4 GB": 4096
+          }
+        }
+      ]
+    }
+  ]
 }
