@@ -37,6 +37,21 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation) for more information.
 
+## 🙏 Credits
+
+- **HellveticaStandard** ([HellveticaPatches](https://github.com/HellveticaStandard/HellveticaPatches), GPL-3.0): the *Disable upgrade popup* and *Disable OTA updates* patches are derived from their *Disable Infinite Upgrade Popup* patch. The bytecode signatures and the analysis of which functions to change are theirs.
+- **Morphe** ([patches template](https://github.com/MorpheApp/morphe-patches-template) and patcher): project structure, build setup and the patch tooling.
+
+See [NOTICE](NOTICE) for the full list.
+
+## ⚖️ Legal
+
+- **Unofficial.** This project is not made, endorsed or sponsored by Sankaku Complex or the makers of the Sankaku app. Names and logos belong to their owners and are used only to say which app the patches are for.
+- **No Sankaku files.** The repository contains no code or assets from the app, and no APKs. Patches are applied on your own device to an APK you already have.
+- **Your risk.** The patches come with no warranty. Modified apps may break the app's terms of service and could lead to restrictions on your account. Check the terms before you use them.
+
 ## 📜 License
 
-Sankaku Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Sankaku Patches are licensed under the [GNU General Public License v3.0](LICENSE), with the additional terms in [NOTICE](NOTICE). Copyright (C) 2026 Cr0w4444.
+
+Parts are derived from other GPL-3.0 projects (see [Credits](#-credits)).
