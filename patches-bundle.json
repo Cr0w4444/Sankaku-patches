@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-01T12:39:32",
-  "description": "## [1.0.0-dev.2](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-01)\n\n### ✨ New Features\n\n* add Disable upgrade popup patch and host-independent video cache key ([0550b93](https://github.com/Cr0w4444/Sankaku-patches/commit/0550b938019ccaede3a8d6222f84c3f4314d524a))",
-  "download_url": "https://github.com/Cr0w4444/Sankaku-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
+  "created_at": "2026-12-01T16:51:57",
+  "description": "## [1.0.0-dev.3](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-01)\n\n### ✨ New Features\n\n* add Post viewer buttons patch (smaller stars, Download and Add to collection) ([a009043](https://github.com/Cr0w4444/Sankaku-patches/commit/a00904309aef77e8c9e25ab5d3f00554f7006865))",
+  "download_url": "https://github.com/Cr0w4444/Sankaku-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.2"
+  "version": "1.0.0-dev.3"
 }
