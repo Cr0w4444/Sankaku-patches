@@ -1,3 +1,15 @@
+/*
+ * Copyright (C) 2026 Cr0w4444
+ *
+ * This file is part of Sankaku Patches, licensed under the GNU General Public License v3.0
+ * (see the LICENSE file in the repository root).
+ *
+ * Derived from HellveticaStandard's "Disable Infinite Upgrade Popup" patch
+ * (https://github.com/HellveticaStandard/HellveticaPatches, GPL-3.0): the Hermes bytecode
+ * signatures and the analysis of which functions to change come from that work.
+ * Thank you to HellveticaStandard.
+ */
+
 package app.sankakucache.patches.updates
 
 import app.morphe.patcher.patch.patch
