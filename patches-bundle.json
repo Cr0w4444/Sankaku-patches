@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-01T16:51:57",
-  "description": "## [1.0.0-dev.3](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-01)\n\n### ✨ New Features\n\n* add Post viewer buttons patch (smaller stars, Download and Add to collection) ([a009043](https://github.com/Cr0w4444/Sankaku-patches/commit/a00904309aef77e8c9e25ab5d3f00554f7006865))",
-  "download_url": "https://github.com/Cr0w4444/Sankaku-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
+  "created_at": "2026-12-01T17:01:14",
+  "description": "## [1.0.0-dev.4](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-01)\n\n### 🐛 Bug Fixes\n\n* place post viewer buttons inside the stars row instead of over it ([acfc433](https://github.com/Cr0w4444/Sankaku-patches/commit/acfc433d0bb4ee7eaef48ce3a60309564a878898))",
+  "download_url": "https://github.com/Cr0w4444/Sankaku-patches/releases/download/v1.0.0-dev.4/patches-1.0.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.3"
+  "version": "1.0.0-dev.4"
 }
