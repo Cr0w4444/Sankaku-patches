@@ -15,8 +15,8 @@ group = "app.sankakucache"
 patches {
     about {
         name = "Sankaku Patches"
-        description = "Morphe patches for the Sankaku app, starting with video caching"
-        source = "https://github.com/Cr0w4444/sankaku-cache-patches"
+        description = "Morphe patches for the Sankaku app: video caching and no upgrade popup"
+        source = "https://github.com/Cr0w4444/Sankaku-patches"
         author = "Cr0w4444"
         contact = "na"
         website = "na"
