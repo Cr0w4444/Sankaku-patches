@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.2",
+  "version": "1.0.0-dev.3",
   "patches": [
     {
       "name": "Disable OTA updates",
@@ -116,6 +116,73 @@
             "2 GB": 2048,
             "4 GB": 4096
           }
+        }
+      ]
+    },
+    {
+      "name": "Post viewer buttons",
+      "description": "Makes the vote stars under pictures and videos smaller and adds Download and Add to collection buttons next to them, so you don't have to open the Share menu.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.sankakucomplex.channel.black",
+          "name": "Sankaku",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF761C",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.29",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "starSize",
+          "title": "Star size",
+          "description": "Size of each vote star in the post viewer. The app's default is 33 dp.",
+          "required": true,
+          "type": "int (Kotlin reflection is not available)",
+          "default": 24,
+          "values": {
+            "Small (20 dp)": 20,
+            "Medium (24 dp)": 24,
+            "Large (28 dp)": 28,
+            "Original (33 dp)": 33
+          }
+        },
+        {
+          "key": "showDownload",
+          "title": "Download button",
+          "description": "Show a Download button next to the stars.",
+          "required": true,
+          "type": "boolean (Kotlin reflection is not available)",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "showCollection",
+          "title": "Add to collection button",
+          "description": "Show a button next to the stars that opens Add to collection.",
+          "required": true,
+          "type": "boolean (Kotlin reflection is not available)",
+          "default": true,
+          "values": null
         }
       ]
     }

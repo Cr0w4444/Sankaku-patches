@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-01)
+
+### ✨ New Features
+
+* add Post viewer buttons patch (smaller stars, Download and Add to collection) ([a009043](https://github.com/Cr0w4444/Sankaku-patches/commit/a00904309aef77e8c9e25ab5d3f00554f7006865))
+
 ## [1.0.0-dev.2](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-01)
 
 ### ✨ New Features
