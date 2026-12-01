@@ -1,8 +1,8 @@
 // Post viewer: smaller vote stars, plus Download and Add to collection buttons next to them.
 //
 // The bar under a post is HeaderLeftContainer (stars + vote count) and HeaderRightContainer
-// (heart, comments, arrow). HeaderLeftContainer is wrapped so it renders in a row with two extra
-// buttons, and RatingComponent gets a smaller star size only inside that row.
+// (heart, comments, arrow). HeaderLeftContainer is wrapped so its row gets two extra buttons after
+// the vote count, and RatingComponent gets a smaller star size only inside that row.
 (function () {
   var SP = globalThis.__sankakuPatches;
   if (!SP) return;
@@ -84,7 +84,7 @@
       var React = SP.mods.react;
       var RN = SP.mods.rn;
       var redux = SP.mods.redux;
-      if (!React || !RN || !redux || !SP.mods.postSelectors) {
+      if (!React || !RN || !redux || !SP.mods.postSelectors || typeof Original !== 'function') {
         return React ? React.createElement(Original, props) : null;
       }
 
@@ -94,12 +94,10 @@
       // Reading a book shows the book's rating here, not a single post's.
       var showButtons = !(props && props.isReadingBook) && post != null;
 
-      var children = [
-        React.createElement(smallStars(React).Provider, { key: 'stars', value: true }, React.createElement(Original, props)),
-      ];
+      var buttons = [];
 
       if (showButtons && SHOW_DOWNLOAD && SP.mods.postActions) {
-        children.push(
+        buttons.push(
           iconButton(React, RN, 'file-download', function () {
             if (!loggedIn) return requireLogin(post);
             dispatch(SP.mods.postActions.downloadPostAction());
@@ -108,7 +106,7 @@
       }
 
       if (showButtons && SHOW_COLLECTION && SP.mods.navigation && SP.mods.scenes) {
-        children.push(
+        buttons.push(
           iconButton(React, RN, 'library-add', function () {
             if (!loggedIn) return requireLogin(post);
             SP.mods.navigation.navigateWithParams(SP.mods.scenes.ScenesKey.ADD_TO_COLLECTION_TAB, { postId: post.id });
@@ -116,7 +114,18 @@
         );
       }
 
-      return React.createElement(RN.View, { style: { flexDirection: 'row', alignItems: 'center' } }, children);
+      // Render the original row (style leftHeader: row, flex 1) and put the buttons inside it,
+      // after the vote count. A separate wrapper row would collapse leftHeader to zero width.
+      // Original is a plain function component, so calling it here runs its hooks as part of
+      // this component, in the same order on every render.
+      var row = Original(props);
+      if (!row || !row.props) return row;
+      var kids = row.props.children;
+      kids = Array.isArray(kids) ? kids.slice() : [kids];
+      if (kids.length) {
+        kids[0] = React.createElement(smallStars(React).Provider, { value: true }, kids[0]);
+      }
+      return React.cloneElement.apply(React, [row, null].concat(kids, buttons));
     }
 
     // Keep the original's memo behaviour (it re-renders when its props change).
