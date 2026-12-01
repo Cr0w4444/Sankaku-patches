@@ -1,3 +1,9 @@
+## [1.0.0-dev.4](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* place post viewer buttons inside the stars row instead of over it ([acfc433](https://github.com/Cr0w4444/Sankaku-patches/commit/acfc433d0bb4ee7eaef48ce3a60309564a878898))
+
 ## [1.0.0-dev.3](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-01)
 
 ### ✨ New Features
