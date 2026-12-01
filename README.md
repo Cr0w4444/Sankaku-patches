@@ -21,11 +21,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.1](https://github.com/Cr0w4444/Sankaku-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.2](https://github.com/Cr0w4444/Sankaku-patches/releases/tag/v1.0.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Sankaku**](PATCHES.md#sankaku-comsankakucomplexchannelblack) | 1 | `4.29` | [`com.sankakucomplex.channel.black`](https://play.google.com/store/apps/details?id=com.sankakucomplex.channel.black) |
+| 1 | [**Sankaku**](PATCHES.md#sankaku-comsankakucomplexchannelblack) | 3 | `4.29` | [`com.sankakucomplex.channel.black`](https://play.google.com/store/apps/details?id=com.sankakucomplex.channel.black) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally

@@ -1,3 +1,9 @@
+## [1.0.0-dev.2](https://github.com/Cr0w4444/Sankaku-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-01)
+
+### ✨ New Features
+
+* add Disable upgrade popup patch and host-independent video cache key ([0550b93](https://github.com/Cr0w4444/Sankaku-patches/commit/0550b938019ccaede3a8d6222f84c3f4314d524a))
+
 ## 1.0.0-dev.1 (2026-12-01)
 
 ### ✨ New Features
