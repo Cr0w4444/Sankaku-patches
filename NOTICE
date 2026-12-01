@@ -19,3 +19,38 @@ provided that such references:
 - Are accurate, factual, and non-misleading;
 - Do not suggest authorship by the Morphe project; and
 - Appear only in a secondary or descriptive context, not as part of the product or project name.
+
+
+Third-party credits
+-------------------
+
+This project contains work derived from, or built on, the following. Each is
+used under the terms of its own license (GPL-3.0 unless stated).
+
+1. HellveticaPatches by HellveticaStandard
+   https://github.com/HellveticaStandard/HellveticaPatches
+   The "Disable upgrade popup" and "Disable OTA updates" patches are derived
+   from HellveticaStandard's "Disable Infinite Upgrade Popup" patch: the Hermes
+   bytecode signatures and the analysis of which functions to change are theirs.
+
+2. Morphe patches template
+   https://github.com/MorpheApp/morphe-patches-template
+   Copyright Morphe. Project structure, build setup and workflows.
+
+3. Morphe patcher (build dependency)
+   https://github.com/MorpheApp
+
+
+No affiliation and no Sankaku code
+----------------------------------
+
+Sankaku Patches is an independent, unofficial project. It is not made,
+endorsed or sponsored by Sankaku Complex or the makers of the Sankaku app.
+"Sankaku" and related names and logos belong to their owners and are used here
+only to say which app these patches are meant for.
+
+This repository contains no code, images or other files taken from the Sankaku
+app. It contains only instructions that a patcher applies to an APK the user
+already has. The patches are published as-is, with no warranty, and you use
+them at your own risk. Check the terms of service of the app and of your
+account before using modified apps; they may not allow it.
